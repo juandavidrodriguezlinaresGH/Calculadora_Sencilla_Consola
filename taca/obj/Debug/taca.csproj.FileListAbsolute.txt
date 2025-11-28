@@ -1,0 +1,7 @@
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\bin\Debug\taca.exe.config
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\bin\Debug\taca.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\bin\Debug\taca.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\obj\Debug\taca.csproj.AssemblyReference.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\obj\Debug\taca.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\obj\Debug\taca.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\taca\taca\obj\Debug\taca.pdb

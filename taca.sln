@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "taca", "taca\taca.csproj", "{D7CAC995-F9F9-4AE0-8F29-35A8DA451668}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Juego Ahorcado", "..\Juego Ahorcado\Juego Ahorcado\Juego Ahorcado.csproj", "{A8C05E9C-AA81-98BB-57B8-779B424A050F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7CAC995-F9F9-4AE0-8F29-35A8DA451668}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7CAC995-F9F9-4AE0-8F29-35A8DA451668}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7CAC995-F9F9-4AE0-8F29-35A8DA451668}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7CAC995-F9F9-4AE0-8F29-35A8DA451668}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8C05E9C-AA81-98BB-57B8-779B424A050F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8C05E9C-AA81-98BB-57B8-779B424A050F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8C05E9C-AA81-98BB-57B8-779B424A050F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8C05E9C-AA81-98BB-57B8-779B424A050F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {666FD5E1-FC69-4240-89D4-0DD9AED73C5E}
+	EndGlobalSection
+EndGlobal
